@@ -390,7 +390,7 @@ jobs:
           -DVCPKG_OVERLAY_TRIPLETS=${{ github.workspace }}/cmake/triplets
           -DVCPKG_INSTALLED_DIR=C:/vcpkg/installed
           -DVCPKG_MANIFEST_MODE=ON
-          -DENABLE_EDITOR=OFF
+          -DENABLE_EDITOR=ON
           -DMU_WARNINGS_AS_ERRORS=ON
           -DMU_ENABLE_SHADER_COMPILATION=ON
           -DGLSLANG_EXE=C:/vcpkg/installed/x64-windows/tools/glslang/glslangValidator.exe
