@@ -230,8 +230,8 @@ jobs:
 
   build-windows:
     name: Windows Native Build (x64, Release, editor OFF)
-    needs: quality
-    if: needs.quality.outputs.windows == 'true'
+    #needs: quality
+    #if: needs.quality.outputs.windows == 'true'
     # By name, as Quality Gates: another image brings another MSVC, and GitHub warns in every job while it moves
     # windows-latest to a new one.
     runs-on: windows-2025-vs2026
